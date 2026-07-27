@@ -1,0 +1,15 @@
+{
+  "name": "Hydee TechVerse",
+  "short_name": "HTV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#03030c",
+  "theme_color": "#03030c",
+  "icons": [
+    {
+      "src": "/images/favi_htv.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

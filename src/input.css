@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@theme 
+{
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  --color-deepSpace: #03030c;
+  --color-midnightSurface: #080816;
+  --color-glassBg: rgba(12, 12, 28, 0.65);
+  --color-electricBlue: #0066FF;
+  --color-electricHover: #0052CC;
+  --color-neonPurple: #8A2BE2;
+  --color-cyberViolet: #B026FF;
+  --color-techWhite: #FFFFFF;
+  --color-digitalGray: #8E8EA8;
+}
